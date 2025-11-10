@@ -1,16 +1,21 @@
-## Hi there 👋
+👋 Привет! Я Маргарита
 
-<!--
-**Di9assip/Di9assip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Начинающий IT-специалист, изучаю Python и создаю первые проекты.  
+Хочу развиваться в backend-разработке и со временем перейти к Java.  
+Люблю учиться новому, анализировать и делать сложные вещи понятными.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Мои навыки:
+-Языки программирования: Python (основы), HTML, CSS
+
+-Инструменты: Git, GitHub, PyCharm, Flask  
+
+-Темы, которые изучала: циклы, списки, словари, Flask, работа с проектами
+
+
+## 🌱 Моя цель
+Создать полноценное портфолио, развить навыки backend-разработки и найти первую стажировку 💼
+
+
+## 📫 Связь со мной
+- Telegram: https://t.me/di9assip
